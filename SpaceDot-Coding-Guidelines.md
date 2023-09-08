@@ -1,3 +1,5 @@
+Author: [Nikolaos Strimpas](https://gitlab.com/NikosStrimpas86)
+
 These are the rules that will help us write software of consistent quality.
 Treat these rules as complementary to the [C++ core guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines). By no means these rules are written in stone and objections by OBSW members will be taken into account. It is recommended that the developer has read the CERT (for [C](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) and [C++](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682)) and MISRA standards (can be found on the private cloud storage of the team). This document is also complementary to the formal technical documents of each project (DDJF_OBSW for AcubeSAT, SDR and MAIVP for PeakSAT).
 
